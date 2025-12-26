@@ -1,0 +1,1 @@
+Raw source for this cleaned paper is maintained at `../../entropy_foundation_action/paper_v0.1.md` (auto-sliced original). Do not edit the raw file; all edits should occur in `../paper.md` with changelog notes in commit messages.

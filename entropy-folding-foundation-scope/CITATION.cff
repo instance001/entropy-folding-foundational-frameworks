@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Please cite this work if you use it.
+title: "Entropy Folding: Foundational Scope"
+version: "1.0-pre"
+date-released: 2025-03-12
+authors:
+  - family-names: Paterson
+    given-names: Anthony
+repository-code: "www.github.com/instance001/entropy-folding-foundational-frameworks"
+license: AGPL-3.0-only
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Paterson
+      given-names: Anthony
+  title: "Entropy Folding: Foundational Scope"
+  year: 2025
+  notes: Working paper prepared from entropy_foundation_scope slice; AGPLv3.
