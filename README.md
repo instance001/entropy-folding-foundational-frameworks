@@ -4,6 +4,11 @@ This repository collects a set of foundational conceptual frameworks intended to
 
 The repository is organized as six coordinated components, reflecting three foundations (Action, Energy, Ontic), each expressed through two complementary layers: a formal conceptual articulation and a meta-level framing for indexing, comparison, and cross-domain reference.
 
+Work continues at:
+https://github.com/instance001/entropy-folding-eureka-cascade-hypothesis
+and
+https://github.com/instance001/entropy-folding-cross-domain-signal-atlas
+
 ## Scope and Limits
 
 The frameworks presented here are:
